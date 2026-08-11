@@ -1,13 +1,13 @@
-#Functions in Python
+# Functions in Python
 
-#SUM FUNCTION
+# SUM FUNCTION
 # def func(a, b):
 #     c = a + b
 #     return
 # rv = func(2,4)
 # print(rv)
 
-#MAKE LEN FUNCTION
+# MAKE LEN FUNCTION
 # def mylen(a):
 #     count = 0
 #     for i in a:
@@ -17,7 +17,7 @@
 # count_of_list = mylen(str1)
 # print(count_of_list)
 
-#Example 2
+# Example 2
 # def func(a):
 #     count = 2
 #     count = count + a
@@ -28,14 +28,14 @@
 # c = func(b)
 # print(c)
 
-#b. Docstring inside a function
-#defining a function
+# b. Docstring inside a function
+# defining a function
 # def func1():
 #     """ This is a docstring that describes what the function do
 #         It simply display a welcome message"""
 #     print("Welcome to Learning Functions in Python")
 
-#calling a function
+# calling a function
 # func1()
 
 # We can access the docstring using the built-in command __doc__. 
@@ -126,7 +126,7 @@
 # print(selection_sort(numbers))
 
 
-#A dictionary_based chatbot that responds to certain keywords
+# A dictionary_based chatbot that responds to certain keywords
 # def simple_bot(message):
 #     responses = {
 #         "Ali":"Muhammad Ali",
@@ -146,9 +146,9 @@
 
 
 
-#ADVANCE FUNCTIONS
+# ADVANCE FUNCTIONS
 
-#Lamda Function (A small anonymous funtion)
+# Lamda Function (A small anonymous funtion)
 # square = lambda x: x ** x
 
 # print(square(5))
@@ -158,7 +158,7 @@
 
 # print(mynum(4,2))
 
-#Example 3
+# Example 3
 # mysum = lambda a,b,c : a+b+c
 # mysub = lambda a,b,c : a - b - c
 # mymul = lambda a,b,c : a * b * c
@@ -173,7 +173,7 @@
 
 # print(rv1,rv2,rv3,rv4)
 
-#Example 4
+# Example 4
 # mylist = [5, 7, 2, 6, 9]
 
 # mylist_squared = []    # create an empty list
@@ -183,7 +183,7 @@
 # print("Original list: ", mylist)
 # print("List with items squared: ", mylist_squared)
 
-#Eample of MAP FUNCTION(Let us use Lambda Function as key argument to map() function to perform the above task)
+# Eample of MAP FUNCTION(Let us use Lambda Function as key argument to map() function to perform the above task)
 # mylist = [5, 7, 2, 6, 9]
 
 # def sqr(x):
@@ -199,7 +199,7 @@
 
 
 
-#Example of map function using lambda
+# Example of map function using lambda
 # mylist = [5, 7, 2, 6, 9]
 
 
@@ -211,21 +211,21 @@
 # print("List with items squared: ", mylist_squared)
 
 
-#Exapme (use upper case using MAP(Lambda function))
+# Exapme (use upper case using MAP(Lambda function))
 # a = "muhammad ali"
 # b = list(map(lambda a : a.upper(),a))
 # print(b)
 
-#Example 3 use map on 2 list 
+# Example 3 use map on 2 list 
 # mylist1 = [4, 8, 3, 2]
 # mylist2 = [3, 1, 2, 6]
 
 # rv1 = list(map(lambda a,b : a+b ,mylist1,mylist2))
 # print(("Sum of two lists :"), rv1)
 
-#Example 1
-#using filter()
-#None Function returns truthy values
+# Example 1
+# using filter()
+# None Function returns truthy values
 
 # mylist = [5, 0, -3, {}, False, 0.0, True, 9, 0j, (), None, 8]
 
@@ -234,7 +234,7 @@
 # print(list(result))
 
 
-#Suppose we want to extract even numbers from a list
+# Suppose we want to extract even numbers from a list
 
 # numbers = [1, 5, 4, 6, 8, 11, 3, 12]
 
@@ -250,7 +250,7 @@
 
 # print("Negative numbers in the list are: ", result)
 
-#Suppose we want to extract vowels from a list of alphabets
+# Suppose we want to extract vowels from a list of alphabets
 
 # characters = ['i', 'z', 'b', 'a', 'd', 'f', 't', 'e','w', 'x']
 
@@ -263,7 +263,7 @@
 
 
 
-#REDUCE FUNTCTION IN ADVANCE PROGRAMMING
+# REDUCE FUNTCTION IN ADVANCE PROGRAMMING
 # a. Example 1:
 # Suppose given a list of numbers and we want to get the accumulative sum of all the numbers in that list
 
@@ -290,3 +290,4 @@
 
 # rv = reduce(myadd, numbers)
 # print(rv)
+

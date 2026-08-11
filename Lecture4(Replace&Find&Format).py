@@ -57,7 +57,7 @@
 
 #EXAMPLE 1
 #where - substring is what we are searching for, - start is the index from where we want to start searching (default value is 0) - end is the index where we want to stop our search (default value is len(str) -1
-# str1 = 'LearningAdvancedPythonProgramming'
+str1 = 'LearningAdvancedPythonProgramming'
 # print(str1.find('Learn'))
 
 
@@ -75,10 +75,10 @@
 
 
 #The str.format() method
-#Example 1:
-age = 51;    name="Kakamanna"
+# #Example 1:
+# age = 51;    name="Kakamanna"
 
-print("Mr. {}, you are {} years old." .format(name, age))
+# print("Mr. {}, you are {} years old." .format(name, age))
 
 
 #Example 2:

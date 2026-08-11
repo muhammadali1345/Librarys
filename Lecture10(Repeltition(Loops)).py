@@ -11,14 +11,14 @@
 
 
 #Example 2  Calculate 100th factorial
-num = 5
-i = 1
-result = 1
+# num = 5
+# i = 1
+# result = 1
 
-while i <= num:
-    result *= i
-    i += 1
-print(result)
+# while i <= num:
+#     result *= i
+#     i += 1
+# print(result)
 #Example 3: input number from user and compute the sum 1+2+3+4+......+n
 
 # n = int(input("Enter a Number :"))
@@ -42,16 +42,16 @@ print(result)
 # print(list1)
 
 # Example 5: Using iterables inside a while loop expression
-# mylist = ['Kiran', 'Khursheed','Aqsa', 'Sana']
-# print("mylist before the loop: ", mylist)
+mylist = ['Kiran', 'Khursheed','Aqsa', 'Sana']
+print("mylist before the loop: ", mylist)
 
-# x = 1
-# while mylist:   #you read it as while there exist elements in the iterable mylist do following
-#     print("This is iteration number: ", x)
-#     x += 1
-#     mylist.pop()   # removes the right most value from the iterable mylist each time it is called
+x = 1
+while mylist:   #you read it as while there exist elements in the iterable mylist do following
+    print("This is iteration number: ", x)
+    x += 1
+    mylist.pop()   # removes the right most value from the iterable mylist each time it is called
     
-# print("mylist after the loop: ",mylist)
+print("mylist after the loop: ",mylist)
 
 # Example 6: Print Fibonacci series
 # n = int(input("Enter count of fibonacci numbers you want to print: "))

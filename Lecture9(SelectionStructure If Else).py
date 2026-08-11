@@ -73,7 +73,7 @@
 
 #Pass Statement(Do Nothing)
 # A Simple Example of pass
-x = 7
+# x = 7
 # if(x>0):
 #     pass
 # print("i will place code when the condition is True ,later :")

@@ -26,7 +26,6 @@
 # print(my_stu.name,"  ",my_stu.rollno,"  ",my_stu.email," ",my_stu.age)
 # my_stu1 = student("Anas Ali",24,"anasraza976@gmail.com")
 # print(my_stu1.name," ",my_stu1.rollno,"  ",my_stu1.email," ",my_stu1.age)
-
 #Methode in classes
 # class circle:
 #     def __init__(self,radius):
@@ -41,11 +40,65 @@
 # print(c)
 
 #Create a bank class in which you can deposit and withdraw money
-class Bank:
-    def __init__(self,dep,withdraw,amount):
-        self.dep = dep
-        self.withdraw = withdraw
-        self.amount = amount
+# class Bank:
+#     def __init__(self,dep,withdraw,amount):
+#         self.dep = dep
+#         self.withdraw = withdraw
+#         self.amount = amount
 
-bnk = Bank(200,100,2000)
-print("DepositAmount :",bnk.dep,"  ","withdraw amount :",bnk.withdraw,"   ","Total amount :",bnk.amount)
+# bnk = Bank(200,100,2000)
+# print("DepositAmount :",bnk.dep,"  ","withdraw amount :",bnk.withdraw,"   ","Total amount :",bnk.amount)
+
+#Inheritance in python
+# class Animal:
+#     def speak(self):
+#         print("Animal Speaking")
+
+# class Dog(Animal):
+#     def bark(self):
+#         print("Woof! Woof!")
+
+# my_dog = Dog()
+# my_dog.speak()  # Comes from Animal!
+# my_dog.bark()   # Comes from Dog!
+
+# class Employee:
+#     def __init__(self, name, salary):
+        # self.name = name
+#         self.salary = salary
+#     def show_salary(self):
+#         print(f"My salary is {self.salary}.")
+# class Manager(Employee):
+#     def __init__(self, name, salary, department):
+#         super().__init__(name, salary)  # Inherit name and salary from Employee
+#         self.department = department
+
+#     def manage(self):
+#         print(f"I manage the {self.department} department.")
+
+# manager1 = Manager("Kiran", 500, "DA")
+
+# # Use the methods
+# manager1.show_salary()   # From Employee
+# manager1.manage()        # From Manager
+
+
+#THIS CODE IS NOT WORKING PROPERLY DO IT LATER
+# class employee:
+#     def __init__(self, salary):
+#         self.salary = salary
+
+# class manager(employee):
+#     def __init__(self):
+#         super().__init__(200000)
+#         print("This is manager salary :",calculate_salary)
+
+# class developer(employee):
+#     def __init__(self):
+#         super().__init__(100000)
+#         print("This is developer salary :",self.salary)
+
+# my_emp = manager()
+# my_emp1 = developer()
+# print(my_emp.calculate_salary(my_emp))
+# print(my_emp1.calculate_salary(my_emp1))

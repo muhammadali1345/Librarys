@@ -168,7 +168,7 @@
 # list2 = str2.split()
 # print(list2)
 
-# JOIN APPLY ON LIST AND ALSO STRING
+# JOIN APPLY ON LIST AND ALSO ON STRING
 # list1 = ['This','is','getting','more','and','more','interesting']
 # str3 = ' '.join(list1)
 # print(str3)

@@ -9,7 +9,7 @@
 # a = "It's my birthday"
 # print(a)
 
-#We can use the id() function to get the memory address of a variable. The id() function returns a unique identifier for an object, which is its memory address in CPython implementation.
+# We can use the id() function to get the memory address of a variable. The id() function returns a unique identifier for an object, which is its memory address in CPython implementation.
 # x = 232
 # y = 3.14
 # print(id(x)) 
@@ -43,6 +43,7 @@
 # c = 20/4
 # print(id(a))
 # print(id(b))
+# print(id(c))
 # #Checks whether two variables refer to the same object in memory.
 # print(a is b)
 # #Compares values of two objects.
@@ -73,7 +74,7 @@
 # print(x[11])
 # print(x[-6])
 
-#immutable error 
+# immutable error 
 # str = "Muhammad Ali"
 # # str[5] = "a"
 # print(id(str))
@@ -81,7 +82,7 @@
 # str = "xyz"
 # print(id(str))
 
-#String slicing is a technique in Python that allows you to extract a portion of a string by specifying a range of indices. The syntax for string slicing is as follows:
+# String slicing is a technique in Python that allows you to extract a portion of a string by specifying a range of indices. The syntax for string slicing is as follows:
 # str1 = 'Michael Jackson'
 # print(str1[12:15])
 # print(str1[0:10:2])
@@ -97,11 +98,11 @@
 # statement = Name + " is the best"
 # print(statement)
 
-#string repetition is a feature in Python that allows you to repeat a string multiple times using the * operator. When you multiply a string by an integer, it creates a new string that consists of the original string repeated that many times. Here's an example:
+# string repetition is a feature in Python that allows you to repeat a string multiple times using the * operator. When you multiply a string by an integer, it creates a new string that consists of the original string repeated that many times. Here's an example:
 # str = 3* " Michael Jackson"
 # print(str)
 
-#string escaping is a technique used in programming to include special characters in a string that would otherwise be difficult or impossible to represent. In Python, you can use the backslash (\) character to escape special characters. Here's an example:
+# string escaping is a technique used in programming to include special characters in a string that would otherwise be difficult or impossible to represent. In Python, you can use the backslash (\) character to escape special characters. Here's an example:
 # print("Muhammad Ali \n is the best")
 # print("Muhammad Ali \t is the best")
 # print("Muhammad Ali \\ is the best")

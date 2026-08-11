@@ -1,0 +1,13 @@
+,Min Temperature
+l.min,"Date           2026-08-01
+City               Lahore
+Temperature            36
+dtype: object"
+k.min,"Date           2026-08-01
+City              Karachi
+Temperature            31
+dtype: object"
+q.min,"Date           2026-08-01
+City               Quetta
+Temperature            29
+dtype: object"

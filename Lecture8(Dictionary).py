@@ -57,11 +57,11 @@
 # print(dict3.keys())
 
 # Access item
-dict3 = {"name":"Kiran",
-         "occupation":"Consultant",
-         "Address":{"house":3,"area":"xyz",
-                    "City":"Lahore"},
-                    "phone":"0300-0000000"}
+# dict3 = {"name":"Kiran",
+#          "occupation":"Consultant",
+#          "Address":{"house":3,"area":"xyz",
+#                     "City":"Lahore"},
+#                     "phone":"0300-0000000"}
 # #Square value give you error if value not found
 # print(dict3["Address"])
 # #get will not give you any error if value not found
